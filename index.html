@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0d10">
+<meta name="description" content="NFC Cards — все наши контакты в одном месте.">
+<title>NFC Cards — цифровая визитка</title>
+<style>
+:root{color-scheme:dark;--bg:#0c0d10;--text:#f7f7f8;--muted:#9da2ad;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;padding:24px 16px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% -10%,rgba(126,136,163,.22),transparent 52%),#0c0d10;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.card{width:min(100%,430px);padding:34px 23px 25px;text-align:center;background:linear-gradient(160deg,#1c1e25,#121419);border:1px solid var(--line);border-radius:28px;box-shadow:0 28px 90px rgba(0,0,0,.48)}
+.mark{width:78px;height:78px;margin:0 auto 21px;display:grid;place-items:center;border-radius:24px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(145deg,#343945,#17191f 72%);font-size:21px;font-weight:800;letter-spacing:.08em}
+h1{margin:0;font-size:clamp(27px,7vw,33px);letter-spacing:-.045em}
+.subtitle{margin:10px 0 28px;color:var(--muted);font-size:14px;line-height:1.5}
+.links{display:grid;gap:12px}
+.link{min-height:66px;display:flex;align-items:center;gap:14px;padding:13px 15px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.045);color:var(--text);text-align:left;text-decoration:none;transition:background .18s,transform .18s,border-color .18s;-webkit-tap-highlight-color:transparent}
+.link:hover,.link:focus-visible{background:#20232b;border-color:rgba(255,255,255,.2);outline:none}
+.link:active{transform:scale(.985)}
+.icon{width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;border-radius:13px;background:rgba(255,255,255,.085);font-size:22px}
+.wa{color:#35d47a}.ig{color:#ed75ad}.gis{color:#76a9ff}.contact{color:#e5e7eb}
+.copy{display:grid;gap:3px}.copy strong{font-size:15px;font-weight:650}.copy small{color:var(--muted);font-size:12px}
+.arrow{margin-left:auto;color:#858b97;font-size:23px}
+.address{margin:18px 0 0;color:#aeb3bd;font-size:12px;line-height:1.5}
+.footer{margin:25px 0 0;color:#747b87;font-size:11px;letter-spacing:.02em}
+@media(max-width:360px){.card{padding:28px 16px 22px}.copy strong{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="mark" aria-hidden="true">NFC</div>
+<h1>NFC Cards</h1>
+<p class="subtitle">Все наши контакты в одном месте</p>
+<nav class="links" aria-label="Контакты NFC Cards">
+<a class="link" href="https://wa.me/77023596288" target="_blank" rel="noopener noreferrer">
+<span class="icon wa" aria-hidden="true">◉</span><span class="copy"><strong>Написать в WhatsApp</strong><small>Связаться с нами напрямую</small></span><span class="arrow">›</span></a>
+<a class="link" href="https://www.instagram.com/nfs_karta_krg?dmpr=MWpnamJqdzU1Zm5mdQ==" target="_blank" rel="noopener noreferrer">
+<span class="icon ig" aria-hidden="true">◎</span><span class="copy"><strong>Instagram</strong><small>Наш профиль и примеры работ</small></span><span class="arrow">›</span></a>
+<a class="link" href="https://2gis.kz/karaganda/geo/11822584677011142/73.100622,49.810348" target="_blank" rel="noopener noreferrer">
+<span class="icon gis" aria-hidden="true">⌖</span><span class="copy"><strong>Мы на 2GIS</strong><small>Адрес: ул. Алиханова, 40</small></span><span class="arrow">›</span></a>
+<a class="link" href="./contact.vcf" download="NFC-Cards.vcf">
+<span class="icon contact" aria-hidden="true">＋</span><span class="copy"><strong>Сохранить контакт</strong><small>Добавить NFC Cards в телефон</small></span><span class="arrow">›</span></a>
+</nav>
+<p class="address">Караганда · ул. Алиханова, 40</p>
+<p class="footer">Спасибо, что выбираете NFC Cards</p>
+</main>
+</body>
+</html>
